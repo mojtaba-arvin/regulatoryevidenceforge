@@ -1,4 +1,28 @@
-# GitHub Repository Bootstrap
+# RegulatoryEvidenceForge
+
+**Status: candidate — product readiness is deferred.**
+
+RegulatoryEvidenceForge is a proposed regulatory and legal-risk intelligence workspace for monitoring changes, mapping obligations to organizations and jurisdictions, and organizing source-linked evidence for structured compliance workflows. The initial product boundary—monitoring, legal research, or enterprise compliance decision support—has not yet been selected or validated.
+
+This repository is a prepared engineering foundation only. It does not monitor regulatory sources, interpret legal obligations, assess compliance, provide legal advice, or produce verified risk decisions. No authoritative jurisdictional corpus, source licensing, customer workflow, validated rules, or production integrations are connected.
+
+## Product readiness boundary
+
+Product implementation remains deferred until the project has:
+- A named accountable owner and direct evidence for a distinct buyer/user and validated workflow.
+- A precise intended purpose and jurisdictional scope, with legal-advice and professional-review boundaries.
+- Authoritative, permissioned source inventory, licensing/redistribution rights, update frequency, correction history, and source provenance requirements.
+- A traceable obligation model linking jurisdiction, effective dates, affected entities, source passages, interpretation, and review status.
+- Qualified human review for legal interpretations and consequential compliance decisions; no unsupported autonomous conclusions.
+- Data rights, privacy, tenant isolation, access controls, retention/deletion, audit, security, and incident-response controls.
+- Representative source-grounded fixtures, measurable acceptance criteria, change-detection accuracy, false-positive/negative analysis, reproducibility, and security testing.
+- Evidence of non-overlap with existing portfolio capabilities, plus an approved distribution, support, and naming strategy.
+
+**Naming status:** RegulatoryEvidenceForge is provisional and not legally or commercially cleared.
+
+Do not use this repository to provide legal advice, certify compliance, or make consequential regulatory decisions. No legal accuracy, compliance coverage, or regulatory conformity is claimed.
+
+---
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
 
