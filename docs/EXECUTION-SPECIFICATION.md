@@ -8,6 +8,8 @@
 > Product type: OPEN
 >
 > This is a working product/engineering contract, not evidence that features are implemented or verified. Replace OPEN markers only with evidence-backed decisions. Mark assumptions explicitly.
+>
+> Implementation authorization: **DEFERRED** (see [Product Readiness](PRODUCT-READINESS.md)). Legal/compliance implementation, authoritative-source ingestion, and deployment are not authorized while this disposition remains DEFERRED. This remains a discovery scaffold; OPEN fields are not commitments and must not be completed without source evidence and an accountable owner.
 
 ## 1. Executive Summary
 - Product:
